@@ -1,0 +1,64 @@
+.Intro .text{
+    position: absolute;
+    /* top:50%; */
+    left: 30vw;
+    /* transform: translate(0,-50%); */
+    display:flex;
+    /* font-size: 50px; */
+    font-weight: 900;
+    width: 80%;
+    overflow-y: hidden;
+    overflow-x: hidden;
+    color: #006fff;
+    /* width: 100%; */
+    /* justify-content: center; */
+}
+#learn{
+    position: absolute;
+    left:2px;
+    color: black;
+}
+.rot-text{
+    position: relative;
+    left:110px;
+}
+.Intro {
+    position:absolute;
+    overflow-x: hidden;
+    top:50%;
+    /* left: 40%; */
+    /* left:50%; */
+    height: 100px;
+    transform: translate(0,-50%);
+    width: 100%;
+    /* margin: 0 auto; */
+    /* height: 100vh; */
+    
+}
+@media (min-width:768px) {
+    .Intro .text{
+        left: 40vw;
+
+    }
+}
+@media (max-width:700px) {
+    .Intro .text{
+        font-size: 40px;
+
+    }
+    .rot-text{
+    position: relative;
+    left:90px;
+}
+}
+
+@media (max-width:570px) {
+    .Intro .text{
+        font-size: 35px;
+         left: 20vw;
+    }
+    .rot-text{
+    position: relative;
+    left:70px;
+}
+}

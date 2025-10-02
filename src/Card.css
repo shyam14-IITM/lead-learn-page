@@ -1,0 +1,4 @@
+.Card:nth-of-type(2n-1){
+    background-color: var(--color-gray-900);
+    color:white;
+}

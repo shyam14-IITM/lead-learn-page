@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+@import "tailwindcss";
+@theme {
+  --color-main: #006fff;
+  --color-main2: oklch(37.3% .034 259.733);
+  --color-second: #000
+  --color-tahiti: #3ab7bf;
+  --color-bermuda: #78dcca;
+}
+.premium .Price ,button:hover{
+  background-color: var(--color-main);
+}
+.premium button{
+  border-color: var(--color-main);
+}
+.gold .Price{
+   background-color: var(--color-amber-400) 
+}
+.gold button:hover{
+  background-color: var(--color-amber-400);
+}
+
+.hide-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;  /* IE and Edge */
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari */
+}
+
+*{ 
+    /* margin:0; */
+/* padding: 0; */
+box-sizing: border-box;
+/* font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; */
+  font-family: "Manrope", sans-serif;
+  /* scroll-behavior: smooth; */
+}
+html,body{
+    /* background-color: #161616; */
+    overflow-x: hidden;
+    
+}
+.html{
+  scroll-behavior: smooth;
+}
